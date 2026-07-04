@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Business data should stay local.
+01_模板/*.xlsx
+02_交接班记录/*.xlsx
+03_生成结果/**
+04_统计报告/**
+05_运行日志/**
+
+!01_模板/.gitkeep
+!02_交接班记录/.gitkeep
+!03_生成结果/.gitkeep
+!04_统计报告/.gitkeep
+!05_运行日志/.gitkeep
+!01_模板/README.md
+!02_交接班记录/README.md
+!03_生成结果/README.md
+!04_统计报告/README.md
+!05_运行日志/README.md
+
+outputs/
+dist/

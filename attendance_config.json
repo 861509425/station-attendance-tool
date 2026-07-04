@@ -1,0 +1,36 @@
+{
+  "sheet_name": "考勤表",
+  "target": {
+    "name_col": "C",
+    "date_start_col": "D",
+    "date_end_col": "AH",
+    "first_person_row": 5,
+    "last_person_row": 40
+  },
+  "source_columns": {
+    "date": "B",
+    "shift": "D",
+    "on_duty": "F",
+    "backup": "H"
+  },
+  "shift_marks": {
+    "夜班": "夜",
+    "早班": "白",
+    "中班": "中"
+  },
+  "backup_mark": "√",
+  "rest_mark": "休",
+  "admin_workday_mark": "√",
+  "fix_external_references": true,
+  "deepseek_check": {
+    "enabled": false,
+    "api_key": "",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash",
+    "timeout_seconds": 60
+  },
+  "admin_names": [],
+  "holidays": {},
+  "extra_workdays": {}
+}
