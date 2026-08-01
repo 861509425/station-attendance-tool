@@ -83,3 +83,12 @@ export DEEPSEEK_API_KEY="your-api-key"
 完整中文说明见：
 
 [README_考勤生成.md](README_考勤生成.md)
+
+## 开发者与联系
+
+- 开发者：杨霖明
+- 联系邮箱：[likingsexual@outlook.com](mailto:likingsexual@outlook.com)
+
+## 支持项目
+
+如果本项目对您有所帮助，欢迎通过支付宝口令红包给予自愿赞赏。您可以将红包口令发送至上述联系邮箱。赞赏完全出于自愿，不构成付费服务、技术支持或功能更新承诺。
